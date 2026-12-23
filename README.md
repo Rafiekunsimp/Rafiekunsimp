@@ -1,4 +1,4 @@
-﻿<img src="assets/banner.png" alt="RAFIE — his omori-styled github profile" width="100%" />
+<img src="assets/banner.png" alt="RAFIE — his omori-styled github profile" width="100%" />
 
 <p align="center">
   <b>Rafie</b> · <sub>@Rafiekunsimp</sub> · <sub>LV 23</sub>
@@ -8,7 +8,7 @@
   <sub>* web dev, data analytics, and a whole lot of omori._</sub>
 </p>
 
-> * "everyone has something they don't want to lose." — OMORI
+> *"everyone has something they don't want to lose."* — OMORI
 
 <p align="center">
   <img src="assets/typing.svg" alt="RAFIE is coding / learning / sleeping / here" width="100%" />
@@ -43,6 +43,10 @@ listening:  OMORI OST
 projects:
   - QwFNfer
   - XryWeb
+  - hollow
+  - edubuf
+  - guestbook
+  - Portfolio
 
 gear:
   os:   CachyOS, Fedora, Windows
@@ -61,6 +65,10 @@ interests:
 <p align="left">
   <a href="https://github.com/Rafiekunsimp/QwFNfer"><img src="https://img.shields.io/badge/QwFNfer-2b2b27?style=for-the-badge&labelColor=0d0d0c&logo=github&logoColor=f0ede8" alt="QwFNfer" /></a>
   <a href="https://github.com/Rafiekunsimp/XryWeb"><img src="https://img.shields.io/badge/XryWeb-2b2b27?style=for-the-badge&labelColor=0d0d0c&logo=github&logoColor=f0ede8" alt="XryWeb" /></a>
+  <a href="https://github.com/Rafiekunsimp/hollow"><img src="https://img.shields.io/badge/hollow-2b2b27?style=for-the-badge&labelColor=0d0d0c&logo=github&logoColor=f0ede8" alt="hollow" /></a>
+  <a href="https://github.com/Rafiekunsimp/edubuf"><img src="https://img.shields.io/badge/edubuf-2b2b27?style=for-the-badge&labelColor=0d0d0c&logo=github&logoColor=f0ede8" alt="edubuf" /></a>
+  <a href="https://github.com/Rafiekunsimp/guestbook"><img src="https://img.shields.io/badge/guestbook-2b2b27?style=for-the-badge&labelColor=0d0d0c&logo=github&logoColor=f0ede8" alt="guestbook" /></a>
+  <a href="https://rafiekunsimp.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-2b2b27?style=for-the-badge&labelColor=0d0d0c&logo=googlechrome&logoColor=f0ede8" alt="Portfolio" /></a>
 </p>
 
 ---
@@ -105,7 +113,7 @@ interests:
 ### <img src="assets/sunny.png" width="22" alt="" /> ▸ VIEWS
 
 <p align="center">
-  <img src="assets/snake-anim.svg" alt="Animated OMORI snake (SMIL)" width="100%" />
+  <img src="assets/snake.svg" alt="Animated OMORI snake" width="100%" />
 </p>
 
 <p align="center">
@@ -115,7 +123,7 @@ interests:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rafiekunsimp&background=0d0d0c&ring=e63946&fire=e63946&currStreakNum=f0ede8&sideNums=f0ede8&currStreakLabel=a3a297&sideLabels=a3a297&dates=a3a297&hide_border=true" width="495" alt="Rafie's GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Rafiekunsimp&background=0d0d0c&ring=e63946&fire=e63946&currStreakNum=f0ede8&sideNums=f0ede8&currStreakLabel=a3a297&sideLabels=a3a297&dates=a3a297&hide_border=true" width="495" alt="Rafie's GitHub streak" />
 </p>
 
 ---
